@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – MealMate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --blue: #1A56A0; --blue-light: #EBF3FB; --blue-mid: #3B7DD8;
+      --dark: #0F1B2D; --body: #2C3A4A; --muted: #6B7A8D;
+      --border: #D6E4F0; --bg: #F7FAFD; --white: #FFFFFF; --accent: #F0A500;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--body); line-height: 1.75; font-size: 16px; }
+    .topbar { background: var(--dark); padding: 14px 32px; display: flex; align-items: center; gap: 10px; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 12px rgba(0,0,0,0.18); }
+    .topbar-icon { width: 32px; height: 32px; background: var(--blue-mid); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .topbar-icon svg { width: 18px; height: 18px; fill: white; }
+    .topbar-name { font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 1rem; color: white; letter-spacing: 0.02em; }
+    .topbar-label { margin-left: auto; font-size: 0.75rem; color: #8FA8C8; letter-spacing: 0.06em; text-transform: uppercase; }
+    .hero { background: linear-gradient(135deg, var(--dark) 0%, #1A3460 60%, var(--blue) 100%); padding: 72px 24px 60px; text-align: center; position: relative; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 70% 30%, rgba(59,125,216,0.25) 0%, transparent 65%); pointer-events: none; }
+    .hero-badge { display: inline-block; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.18); color: #A8C8F0; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; padding: 6px 16px; border-radius: 100px; margin-bottom: 24px; }
+    .hero h1 { font-family: 'Lora', serif; font-size: clamp(2rem, 5vw, 3rem); font-weight: 600; color: white; letter-spacing: -0.01em; margin-bottom: 14px; }
+    .hero-sub { color: #A8C8F0; font-size: 0.95rem; font-weight: 300; }
+    .container { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+    .meta-strip { background: var(--white); border-bottom: 1px solid var(--border); padding: 14px 0; }
+    .meta-inner { max-width: 780px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; font-size: 0.82rem; color: var(--muted); }
+    .meta-item { display: flex; align-items: center; gap: 6px; }
+    .meta-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--blue-mid); }
+    main { padding: 52px 0 80px; }
+    .section { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 36px 40px; margin-bottom: 24px; animation: fadeUp 0.4s ease both; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    .section-num { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; background: var(--blue-light); color: var(--blue); border-radius: 8px; font-size: 0.78rem; font-weight: 600; margin-bottom: 10px; }
+    h2 { font-family: 'Lora', serif; font-size: 1.25rem; font-weight: 600; color: var(--dark); margin-bottom: 14px; line-height: 1.3; }
+    h3 { font-size: 0.9rem; font-weight: 600; color: var(--blue); text-transform: uppercase; letter-spacing: 0.06em; margin: 24px 0 8px; }
+    p { color: var(--body); font-size: 0.95rem; margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul { list-style: none; margin: 10px 0 14px 0; padding: 0; }
+    ul li { position: relative; padding-left: 20px; font-size: 0.93rem; color: var(--body); margin-bottom: 6px; }
+    ul li::before { content: ''; position: absolute; left: 0; top: 10px; width: 7px; height: 7px; border-radius: 50%; background: var(--blue-mid); opacity: 0.7; }
+    .highlight { background: var(--blue-light); border-left: 3px solid var(--blue-mid); border-radius: 0 10px 10px 0; padding: 16px 20px; margin: 16px 0; font-size: 0.92rem; color: var(--dark); }
+    .contact-card { background: linear-gradient(135deg, var(--dark) 0%, #1A3460 100%); border-radius: 14px; padding: 36px 40px; margin-bottom: 24px; animation: fadeUp 0.4s ease 0.5s both; }
+    .contact-card h2 { color: white; }
+    .contact-card p { color: #A8C8F0; }
+    .contact-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; background: var(--blue-mid); color: white; text-decoration: none; font-size: 0.9rem; font-weight: 500; padding: 12px 22px; border-radius: 100px; transition: background 0.2s, transform 0.15s; }
+    .contact-link:hover { background: #2B6CC8; transform: translateY(-1px); }
+    .contact-link svg { width: 16px; height: 16px; fill: white; }
+    .consent { background: #FFFBF0; border: 1px solid #F0D080; border-radius: 14px; padding: 28px 36px; margin-bottom: 40px; display: flex; gap: 16px; align-items: flex-start; animation: fadeUp 0.4s ease 0.55s both; }
+    .consent-icon { flex-shrink: 0; width: 36px; height: 36px; background: var(--accent); border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+    .consent-icon svg { width: 20px; height: 20px; fill: white; }
+    .consent p { font-size: 0.88rem; color: #7A5A00; margin: 0; }
+    .consent strong { color: #5A3E00; }
+    footer { border-top: 1px solid var(--border); padding: 28px 24px; text-align: center; font-size: 0.8rem; color: var(--muted); background: var(--white); }
+    @media (max-width: 600px) { .section, .contact-card { padding: 24px 20px; } .hero { padding: 52px 20px 44px; } .consent { padding: 20px; flex-direction: column; } .topbar { padding: 12px 20px; } }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-icon">
+      <svg viewBox="0 0 24 24"><path d="M18.06 22.99h1.66c.84 0 1.53-.64 1.63-1.46L23 5.05h-5V1h-1.97v4.05h-4.97l.3 2.34c1.71.47 3.31 1.32 4.27 2.26 1.44 1.42 2.43 2.89 2.43 5.29v8.05zM1 21.99V21h15.03v.99c0 .55-.45 1-1.01 1H2.01c-.56 0-1.01-.45-1.01-1zm15.03-7c0-4.5-6.27-5-8.03-5-1.76 0-8.03.5-8.03 5h16.06zM4.5 8H2v2.44C3.27 9.5 4.6 8.92 6 8.5L4.5 8zm1.5 2.44L5.44 8H9c-1.14.48-2.14 1.15-3 1.9v.54zM12 8l1.5 2.44C12.14 9.15 11.14 8.48 10 8h2zm1.5 2.44L14.56 8H18c-1.14.48-2.14 1.15-3 1.9v.54z"/></svg>
+    </div>
+    <span class="topbar-name">MealMate</span>
+    <span class="topbar-label">Privacy Policy</span>
+  </div>
+  <div class="hero">
+    <div class="hero-badge">Legal Document</div>
+    <h1>Privacy Policy</h1>
+    <p class="hero-sub">MealMate Mobile Application</p>
+  </div>
+  <div class="meta-strip">
+    <div class="meta-inner">
+      <div class="meta-item"><div class="meta-dot"></div> Effective Date: May 7, 2026</div>
+      <div class="meta-item"><div class="meta-dot"></div> Last Updated: May 7, 2026</div>
+      <div class="meta-item"><div class="meta-dot"></div> Platform: Android</div>
+    </div>
+  </div>
+  <main>
+    <div class="container">
+      <div class="section"><div class="section-num">1</div><h2>Introduction</h2><p>MealMate ("we," "our," or "us") is committed to protecting the privacy of our users. This Privacy Policy describes how MealMate collects, uses, and safeguards information in connection with your use of our mobile application.</p><p>By accessing or using MealMate, you acknowledge that you have read, understood, and agree to the practices described herein.</p></div>
+      <div class="section"><div class="section-num">2</div><h2>About MealMate</h2><p>MealMate is a meal calculation and expense management application designed to help users plan and monitor meal-related expenses, grocery calculations, and daily meal tracking.</p><div class="highlight">Our platform is built with a <strong>privacy-first approach</strong> — collecting only the minimum data necessary to deliver core functionality.</div></div>
+      <div class="section"><div class="section-num">3</div><h2>Information We Collect</h2><p>MealMate is designed to minimize data collection. We do not intentionally gather sensitive personal information.</p><h3>3.1 Account Information</h3><p>If you create an account, we may collect limited information such as an email address, solely for the purposes of:</p><ul><li>Authentication and secure account access</li><li>Account management and administration</li><li>Responding to user support inquiries</li></ul><p>MealMate does not collect full legal names, phone numbers, national identification numbers, or financial account credentials.</p><h3>3.2 Technical and Device Information</h3><p>To maintain app stability and improve performance, MealMate may automatically process limited technical information, including:</p><ul><li>Device type and model</li><li>Android operating system version</li><li>App performance metrics</li><li>Crash reports and diagnostic logs</li></ul><p>This information is used exclusively for maintaining app functionality and is not used to identify individual users.</p><h3>3.3 Meal and Expense Data</h3><p>Meal calculations, grocery expense records, and other data you enter into MealMate are processed locally on your device to deliver the app's core features. We do not sell, rent, or transfer this information to third parties.</p></div>
+      <div class="section"><div class="section-num">4</div><h2>How We Use Information</h2><p>Any information processed by MealMate may be used for the following purposes:</p><ul><li>Delivering and maintaining core application functionality</li><li>Improving app performance, stability, and user experience</li><li>Managing user authentication and account security</li><li>Preventing unauthorized access, fraud, or misuse</li><li>Responding to user support and service requests</li></ul></div>
+      <div class="section"><div class="section-num">5</div><h2>Data Security</h2><p>We implement commercially reasonable administrative, technical, and physical safeguards to protect information processed through MealMate. Where applicable, data transmissions are secured using encrypted HTTPS connections.</p><p>Please be aware that no method of electronic storage or internet transmission is completely secure. While we strive to protect your information, we cannot guarantee absolute security.</p></div>
+      <div class="section"><div class="section-num">6</div><h2>Third-Party Services</h2><p>MealMate may integrate trusted third-party services to support app functionality, analytics, advertising, or hosting. These may include:</p><ul><li>Google Play Services</li><li>Meta Audience Network / Facebook Ads</li><li>Cloud hosting providers</li><li>Analytics platforms</li></ul><p>Each third-party service operates under its own privacy policy and terms of service. We encourage you to review those policies independently. MealMate does not control how these services handle data.</p></div>
+      <div class="section"><div class="section-num">7</div><h2>Advertising</h2><p>MealMate may display advertisements served by third-party advertising networks. Advertising providers may use limited, non-personally identifiable, device-related information to deliver personalized or non-personalized advertisements, in accordance with their own privacy policies and applicable regulations.</p></div>
+      <div class="section"><div class="section-num">8</div><h2>Data Sharing and Disclosure</h2><p>MealMate does not sell, rent, or trade user information to any third party. Information may only be disclosed in the following limited circumstances:</p><ul><li>As required by applicable law, regulation, or legal process</li><li>To protect the rights, property, or safety of MealMate, our users, or the public</li><li>To trusted service providers who are contractually obligated to handle data securely and only as necessary to perform services on our behalf</li></ul></div>
+      <div class="section"><div class="section-num">9</div><h2>Children's Privacy</h2><p>MealMate is not directed to children under the age of 13. We do not knowingly collect personal information from children. If we become aware that we have inadvertently received personal information from a child under 13, we will take prompt steps to delete such information.</p><p>If you believe a child has provided us with personal information, please contact us immediately using the details in Section 12.</p></div>
+      <div class="section"><div class="section-num">10</div><h2>Your Rights and Choices</h2><p>Subject to applicable law, you may request:</p><ul><li>Access to the personal information we hold about you</li><li>Correction of inaccurate or incomplete information</li><li>Deletion of your account and associated information</li></ul><p>To submit a request, please contact us using the information provided in Section 12. We will respond within a reasonable timeframe and in accordance with applicable law.</p></div>
+      <div class="section"><div class="section-num">11</div><h2>Changes to This Privacy Policy</h2><p>We may update this Privacy Policy periodically to reflect changes in our practices, legal requirements, or app functionality. Any revisions will be posted on this page with an updated effective date.</p><p>Your continued use of MealMate following any update constitutes your acceptance of the revised Policy.</p></div>
+      <div class="contact-card"><div class="section-num" style="background:rgba(255,255,255,0.12);color:white;">12</div><h2>Contact Information</h2><p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:</p><a class="contact-link" href="mailto:khalidhasan837@gmail.com"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>khalidhasan837@gmail.com</a></div>
+      <div class="consent"><div class="consent-icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg></div><p><strong>Consent:</strong> By downloading, accessing, or using the MealMate application, you acknowledge that you have read and understood this Privacy Policy and agree to its terms. If you do not agree, please discontinue use of the application.</p></div>
+    </div>
+  </main>
+  <footer>&copy; 2026 MealMate. All rights reserved. &nbsp;|&nbsp; Privacy Policy</footer>
+</body>
+</html>
